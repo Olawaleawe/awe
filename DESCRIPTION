@@ -1,0 +1,40 @@
+Package: awe
+Type: Package
+Title: Analyze, Wrap, Explain -- An End-to-End Framework for
+        Exploratory Data Analysis, Modelling, and Explainable Machine
+        Learning
+Version: 0.2.0
+Authors@R: person("Olushina Olawale", "Awe", email = "olawaleawe@gmail.com",
+    role = c("aut", "cre"), comment = c(ORCID = "0000-0002-0442-4519"))
+Description: Provides a single, coherent workflow that carries a data set
+    from import through exploratory data analysis, automatic model
+    selection across a broad bank of regression and classification
+    learners, model wrapping, ensembling, hyperparameter tuning,
+    explainability (permutation importance, partial dependence,
+    individual conditional expectation, and optional SHAP/LIME via
+    'DALEX'/'iml' when installed), evaluation, narrative storytelling,
+    and reporting. The name 'awe' stands for the three pillars of the
+    package: Analyze, Wrap, Explain. A single call to awe() returns an
+    'awe' object that can be summarised, plotted, explained, and
+    reported with simple generic methods (summary(), plot(), explain(),
+    report(), predict()). A consistent, ggplot2-based visual identity
+    (theme_awe(), awe_palette()) is used throughout, with base-graphics
+    fallbacks so the package never requires a plotting dependency.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.6.0)
+Imports: stats, utils, graphics, grDevices, rpart
+Suggests: ggplot2, randomForest, ranger, xgboost, nnet, e1071, kernlab,
+        glmnet, gbm, class, MASS, earth, pls, corrplot, rpart.plot,
+        patchwork, gridExtra, scales, viridis, DALEX, iml, rmarkdown,
+        knitr, testthat (>= 3.0.0)
+RoxygenNote: 7.3.1
+VignetteBuilder: knitr
+URL: https://github.com/olawaleawe/awe
+BugReports: https://github.com/olawaleawe/awe/issues
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-08-13 13:13:23 UTC; root
+Author: Olushina Olawale Awe [aut, cre]
+    (<https://orcid.org/0000-0002-0442-4519>)
+Maintainer: Olushina Olawale Awe <olawaleawe@gmail.com>
